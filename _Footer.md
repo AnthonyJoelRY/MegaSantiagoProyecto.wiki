@@ -1,4 +1,4 @@
-# Wiki – Proyecto MegaSantiago
+# Indice – Proyecto MegaSantiago
 
 Documentación técnica y funcional del proyecto **MegaSantiago**.
 
