@@ -16,4 +16,3 @@ Documentación técnica y funcional del proyecto **MegaSantiago**.
 6. [Tecnologías Utilizadas](Tecnologias)
 7. [Instalación y Configuración](Instalacion)
 8. [Roles y Permisos](Roles-y-Permisos)
-9. [Conclusiones y Recomendaciones](Conclusiones)
