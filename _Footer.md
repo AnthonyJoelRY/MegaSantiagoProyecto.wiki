@@ -1,17 +1,8 @@
----
+# Licencia
 
-### Proyecto MegaSantiago
+Este proyecto se distribuye bajo la **Apache License, Version 2.0**.
 
-Documentación técnica y funcional del sistema **MegaSantiago**.
+© 2025–2026 Grupo7Utpl2025
 
-**Autores:**
-- Leandro Saquisari  
-- Alberto Herrera  
-- Anthony Romero  
-- Josue Pardo  
-
-**Tecnologías:** PHP 8 · MySQL · Bootstrap · PayPal API  
-**Hosting:** InfinityFree  
-
-Universidad Técnica Particular de Loja (UTPL)  
-Año: 2026
+Puedes consultar el texto completo de la licencia en:
+https://www.apache.org/licenses/LICENSE-2.0
