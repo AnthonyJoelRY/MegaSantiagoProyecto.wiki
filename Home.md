@@ -1,1 +1,1 @@
-Welcome to the MegaSantiagoFront wiki!
+¡Bienvenidos a la wiki del proyecto de MegaSantiago!
