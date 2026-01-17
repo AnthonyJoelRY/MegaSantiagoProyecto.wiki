@@ -8,8 +8,8 @@ Documentación técnica y funcional del proyecto **MegaSantiago**.
 
 ## Índice
 
-1. [Descripción del Proyecto](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/Descripci%C3%B3n-del-Proyecto)
-2. [Requisitos del Sistema](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/Requisitos-del-Sistema)
+1. [Descripción del Proyecto](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/01%E2%80%90Descripci%C3%B3n-del-Proyecto)
+2. [Requisitos del Sistema](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/02%E2%80%90Requisitos-del-Sistema)
 3. [Diagramas](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/03%E2%80%90Diagramas-del-Sistema)
 4. [Arquitectura y Diseño](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/04%E2%80%90Arquitectura-y-Dise%C3%B1o)
 5. [Código Fuente](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/05%E2%80%90C%C3%B3digo-Fuente)
