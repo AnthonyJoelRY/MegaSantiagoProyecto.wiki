@@ -295,15 +295,37 @@ class Producto implements JsonSerializable {
 </section>
 
 <section style="border:1px solid #d0d7de; border-radius:10px; padding:16px; margin:16px 0;">
-  <h2 style="margin-top:0;">Espacio para Diagramas de Arquitectura</h2>
-  <p style="margin:0 0 10px 0; line-height:1.6;">
-    Se recomienda agregar aquí diagramas como: MVC general, componentes del panel, despliegue (hosting) y flujo de request.
-  </p>
+  <h2 style="margin-top:0;">Diagramas de Arquitectura</h2>
 
-  <div style="border:2px dashed #d0d7de; padding:20px; text-align:center; color:#57606a;">
-    Espacio reservado para diagramas (Arquitectura MVC / Componentes / Despliegue)
-  </div>
+  <h3 style="margin-bottom:6px;">Modelo de Contexto</h3>
+  <img
+    src="https://github.com/user-attachments/assets/8e40911f-42c3-4f43-a88f-2dcf12401dd3"
+    alt="Modelo de Contexto"
+    style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:8px; padding:6px; margin:10px 0 16px 0;"
+  >
+
+  <h3 style="margin-bottom:6px;">Modelo de Desarrollo (Arquitectura por capas / MVC)</h3>
+  <img
+    src="https://github.com/user-attachments/assets/4dc16625-be79-4b5a-affb-4a6566f4370f"
+    alt="Modelo de Desarrollo - Arquitectura"
+    style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:8px; padding:6px; margin:10px 0 16px 0;"
+  >
+
+  <h3 style="margin-bottom:6px;">Modelo Físico (Despliegue)</h3>
+  <img
+    src="https://github.com/user-attachments/assets/2950b24a-5d29-49df-b77b-0b3d7fa36b69"
+    alt="Modelo Físico"
+    style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:8px; padding:6px; margin:10px 0 16px 0;"
+  >
+
+  <h3 style="margin-bottom:6px;">Modelo de Escenario (Flujo general)</h3>
+  <img
+    src="https://github.com/user-attachments/assets/ff4c6524-9ec1-4937-8685-a9fa6dd6f952"
+    alt="Modelo de Escenario - General"
+    style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:8px; padding:6px; margin:10px 0 0 0;"
+  >
 </section>
+
 
 <hr>
 
