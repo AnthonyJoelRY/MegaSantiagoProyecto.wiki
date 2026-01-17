@@ -471,13 +471,9 @@ return $stmt-&gt;fetchAll(PDO::FETCH_ASSOC) ?: [];
 </section>
 
 <section style="border:1px solid #d0d7de; border-radius:10px; padding:16px; margin:16px 0;">
-  <h3 style="margin-top:0;">5) Vista: ejemplo visible (corregido para que se vea en Wiki)</h3>
+  <h3 style="margin-top:0;">5) Vista: ejemplo visible</h3>
   <p style="margin:0 0 10px 0; line-height:1.6;">
     <strong>Archivo:</strong> <code>View/admin/productos/index.view.php</code>
-  </p>
-
-  <p style="margin:0 0 10px 0; line-height:1.6; color:#57606a;">
-    Nota: este código está escapado (&amp;lt; &amp;gt;) para que GitHub Wiki lo muestre correctamente.
   </p>
 
   <pre style="background:#0b1020; color:#e6edf3; border-radius:8px; padding:12px; overflow:auto; border:1px solid #d0d7de;"><code>
