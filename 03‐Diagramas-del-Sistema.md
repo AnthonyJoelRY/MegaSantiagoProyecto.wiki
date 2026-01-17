@@ -20,8 +20,12 @@
     externos y otros sistemas relacionados.
   </p>
 
-  <div style="border:2px dashed #d0d7de; padding:20px; text-align:center; color:#57606a;">
-    Espacio reservado para el diagrama de Contexto
+  <div style="text-align:center; margin-top:12px;">
+    <img
+      src="https://github.com/user-attachments/assets/8e40911f-42c3-4f43-a88f-2dcf12401dd3"
+      alt="Diagrama de Contexto"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
   </div>
 </section>
 
@@ -35,8 +39,22 @@
     componentes y su relación.
   </p>
 
-  <div style="border:2px dashed #d0d7de; padding:20px; text-align:center; color:#57606a;">
-    Espacio reservado para el diagrama de Desarrollo
+  <h3 style="margin:12px 0 6px 0;">Diagrama 1</h3>
+  <div style="text-align:center; margin-top:8px;">
+    <img
+      src="https://github.com/user-attachments/assets/102108be-9011-47bb-9d16-f75942ca5a7a"
+      alt="Modelo de Desarrollo - Diagrama 1"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
+  </div>
+
+  <h3 style="margin:16px 0 6px 0;">Diagrama 2</h3>
+  <div style="text-align:center; margin-top:8px;">
+    <img
+      src="https://github.com/user-attachments/assets/4dc16625-be79-4b5a-affb-4a6566f4370f"
+      alt="Modelo de Desarrollo - Diagrama 2"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
   </div>
 </section>
 
@@ -50,8 +68,40 @@
     y las funcionalidades principales.
   </p>
 
-  <div style="border:2px dashed #d0d7de; padding:20px; text-align:center; color:#57606a;">
-    Espacio reservado para el diagrama de Escenario
+  <h3 style="margin:12px 0 6px 0;">General</h3>
+  <div style="text-align:center; margin-top:8px;">
+    <img
+      src="https://github.com/user-attachments/assets/ff4c6524-9ec1-4937-8685-a9fa6dd6f952"
+      alt="Modelo de Escenario - General"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
+  </div>
+
+  <h3 style="margin:16px 0 6px 0;">Administrador</h3>
+  <div style="text-align:center; margin-top:8px;">
+    <img
+      src="https://github.com/user-attachments/assets/a7d3a418-6ae6-4314-a4aa-27366ce78a43"
+      alt="Modelo de Escenario - Administrador"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
+  </div>
+
+  <h3 style="margin:16px 0 6px 0;">Pasarela de Pagos</h3>
+  <div style="text-align:center; margin-top:8px;">
+    <img
+      src="https://github.com/user-attachments/assets/638da6df-ecbd-404c-9347-57d11baaf0fe"
+      alt="Modelo de Escenario - Pasarela de Pagos"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
+  </div>
+
+  <h3 style="margin:16px 0 6px 0;">Cliente</h3>
+  <div style="text-align:center; margin-top:8px;">
+    <img
+      src="https://github.com/user-attachments/assets/86ddf857-4554-4b9a-ac79-e77964299460"
+      alt="Modelo de Escenario - Cliente"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
   </div>
 </section>
 
@@ -65,8 +115,12 @@
     bases de datos y componentes de despliegue.
   </p>
 
-  <div style="border:2px dashed #d0d7de; padding:20px; text-align:center; color:#57606a;">
-    Espacio reservado para el diagrama Físico
+  <div style="text-align:center; margin-top:12px;">
+    <img
+      src="https://github.com/user-attachments/assets/2950b24a-5d29-49df-b77b-0b3d7fa36b69"
+      alt="Modelo Físico"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
   </div>
 </section>
 
@@ -80,22 +134,22 @@
     componentes internos.
   </p>
 
-  <div style="border:2px dashed #d0d7de; padding:20px; text-align:center; color:#57606a;">
-    Espacio reservado para el diagrama Lógico
+  <h3 style="margin:12px 0 6px 0;">Diagrama 1</h3>
+  <div style="text-align:center; margin-top:8px;">
+    <img
+      src="https://github.com/user-attachments/assets/327b9d55-8922-4fb3-b182-3f37759109d2"
+      alt="Modelo Lógico - Diagrama 1"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
+  </div>
+
+  <h3 style="margin:16px 0 6px 0;">Diagrama 2</h3>
+  <div style="text-align:center; margin-top:8px;">
+    <img
+      src="https://github.com/user-attachments/assets/54493374-c130-459d-9188-af3984d3c6d2"
+      alt="Modelo Lógico - Diagrama 2"
+      style="max-width:100%; height:auto; border:1px solid #d0d7de; border-radius:10px; padding:8px; background:#fff;"
+    >
   </div>
 </section>
 
-<!-- ========================= -->
-<!-- PROCESOS -->
-<!-- ========================= -->
-<section style="border:1px solid #d0d7de; border-radius:10px; padding:16px; margin:16px 0;">
-  <h2 style="margin-top:0;">Modelo de Procesos</h2>
-  <p style="line-height:1.6;">
-    Este diagrama muestra el flujo de procesos del sistema, detallando las actividades,
-    decisiones y secuencias principales.
-  </p>
-
-  <div style="border:2px dashed #d0d7de; padding:20px; text-align:center; color:#57606a;">
-    Espacio reservado para el diagrama de Procesos
-  </div>
-</section>
