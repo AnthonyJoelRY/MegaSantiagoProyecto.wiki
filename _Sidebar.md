@@ -17,7 +17,7 @@ diseño, arquitectura, tecnologías, instalación y control de accesos del siste
 6. [Tecnologías Utilizadas](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/06%E2%80%90Tecnolog%C3%ADas-Utilizadas)
 7. [Instalación y Configuración](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/07%E2%80%90Instalaci%C3%B3n-y-Configuraci%C3%B3n)
 8. [Roles y Permisos](https://github.com/AnthonyJoelRY/MegaSantiagoFront/wiki/08%E2%80%90Roles-y-Permisos)
-
+9. [API de Sincronización](https://github.com/AnthonyJoelRY/MegaSantiagoProyecto/wiki/09%E2%80%90API-de-Sincronizaci%C3%B3n)
 ---
 
 Esta wiki tiene como objetivo servir como guía de referencia para el desarrollo,
